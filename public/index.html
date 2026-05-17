@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Notes App</title>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome for icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..."
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<body>
+  <!-- Animated background -->
+  <div class="background-animation">
+    <div class="floating-shapes">
+      <div class="shape shape1"></div>
+      <div class="shape shape2"></div>
+      <div class="shape shape3"></div>
+      <div class="shape shape4"></div>
+      <div class="shape shape5"></div>
+    </div>
+  </div>
+
+  <!-- Notes App Container -->
+  <div class="container">
+    <div class="header">
+      <i class="fas fa-sticky-note header-icon"></i>
+      <h1>Simple Notes</h1>
+      <p class="subtitle">Capture your thoughts, instantly.</p>
+    </div>
+
+    <!-- Form to add a new note -->
+    <form id="note-form" class="note-form">
+      <div class="input-group">
+        <i class="fas fa-pen input-icon"></i>
+        <input
+          type="text"
+          id="note-input"
+          placeholder="Type a new note..."
+          autocomplete="off"
+          required
+          aria-label="Type your note here"
+        />
+        <button type="submit" class="add-btn">
+          <i class="fas fa-plus"></i> Add Note
+        </button>
+      </div>
+    </form>
+
+    <!-- Notes Display Section -->
+    <div class="notes-container">
+      <ul id="notes-list"></ul>
+
+      <!-- Empty State -->
+      <div class="empty-state" id="empty-state">
+        <i class="fas fa-folder-open"></i>
+        <p>No notes yet. Start by adding one!</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
